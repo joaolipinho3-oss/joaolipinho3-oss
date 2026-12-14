@@ -32,7 +32,10 @@
 </a>
 
 --- 
+### 🚧 Projeto pessoal
+<a href="https://enciclolixo-co8l.vercel.app/">ENCICLOLIXO NET </a>
 
+---
 ### 📩️ Contato Profissional
 
 <a href="mailto:jean.henry0201contato@gmail.com"> Clique aqui </a> para me contatar!
